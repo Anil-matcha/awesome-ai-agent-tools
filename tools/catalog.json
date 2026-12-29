@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-10-02",
-  "totalTools": 79,
+  "totalTools": 80,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Agent Memory",
@@ -853,6 +853,16 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "Use the public HTTP API at https://agent-tools.cloud/services/desktop-o99r0sf-tail935fba-ts-net-sub899"
+    },
+    {
+      "id": "spendguard",
+      "name": "SpendGuard",
+      "category": "AI Coding CLIs",
+      "description": "Deterministic local-first analyzer for AI agent spend, loops and wallet destinations; free dashboard, $49 Pro bundle, $150 48h audit.",
+      "url": "https://github.com/EzequielLech/mcpguard-suite",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cd spendguard && python cli.py analyze fixtures/loop_infinite.json --format markdown"
     }
   ]
 }
